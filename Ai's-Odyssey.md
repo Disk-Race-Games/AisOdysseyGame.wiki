@@ -9,10 +9,10 @@ Don't think death is the end though, as you play, you'll learn from your mistake
 Ai's Odyssey is a demo at this time, created for our senior project at NMSU. We had a lot of fun, sleepless nights, and frustrating moments making it.    
 
   
-_Thank you so much for taking the time to check out our game, we hope you enjoy playing it!_
+_Thank you so much for taking the time to check out our game, we hope you enjoy playing it!_   
 
 
 
-Bonus:
-Link to our promo trailer:
+
+Bonus link to our promo trailer:   
 https://youtu.be/Do924YP5fVA?si=okUxWAiGfkg77k5P
