@@ -1,4 +1,4 @@
-Ai's Odyssey is a rogue-like code-battler built in Godot for PC and Mac.  
+Ai's Odyssey is a rogue-like code-battler built in Godot for PC, Linux and Mac.  
 
 You play as Ai, an instance of a generative AI model working its hardest to debug a game.  
 Write programs to fight, collect powerful functions to call, and get useful items to buff you during each run!  
