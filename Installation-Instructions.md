@@ -18,3 +18,7 @@
       c. Click "Open Anyway" to run the game
    5. Have fun!
 
+
+## Linux
+
+Instructions coming soon...
