@@ -6,6 +6,8 @@ Be careful though, if you die, you'll be replaced with a new instance, losing th
 Don't think death is the end though, as you play, you'll learn from your mistakes, improving your code for future runs.  
 
 
+***
+
 Ai's Odyssey is a demo at this time, created for our senior project at NMSU. We had a lot of fun, sleepless nights, and frustrating moments making it.    
 
   
@@ -13,6 +15,8 @@ _Thank you so much for taking the time to check out our game, we hope you enjoy 
 
 
 
+
+***
 
 Bonus link to our promo trailer:   
 https://youtu.be/Do924YP5fVA?si=okUxWAiGfkg77k5P
